@@ -1,0 +1,28 @@
+postCloudbedsWebhookDto {
+  reservationId: '7355512508738',
+  propertyId: 314789,
+  propertyId_str: '314789',
+  version: '1.0',
+  event: 'reservation/deleted',
+  timestamp: 1743514971.856706
+}
+
+postCloudbedsWebhookDto {
+  reservationId: '7355512508738',
+  propertyId: 314789,
+  propertyId_str: '314789',
+  version: '1.0',
+  event: 'reservation/deleted',
+  timestamp: 1743514972.118956
+}
+
+postCloudbedsWebhookDto {
+  reservationID: '6353095041143',
+  propertyID: 314789,
+  propertyID_str: '314789',
+  startDate: '2025-04-01',
+  endDate: '2025-04-02',
+  version: '1.0',
+  event: 'reservation/created',
+  timestamp: 1743515020.164496
+}
